@@ -71,15 +71,6 @@
 
 <br/>
 
-## Hackatime Stats
-
-<!-- Wakatime Stats -->
-<a href="https://github-readme-stats.hackclub.dev/api/wakatime?username=3106&api_domain=hackatime.hackclub.com&theme=default&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8">
-  <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=3106&api_domain=hackatime.hackclub.com&theme=default&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" />
-</a>
-
-<br/>
-
 ## Hackatime Heatmap (Daily worker, not a regular commiter)
 
 <!-- Activity Heatmap -->
